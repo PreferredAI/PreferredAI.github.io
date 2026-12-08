@@ -19,6 +19,32 @@ export const PUBLICATIONS_DATA: YearSection[] = [
     year: "2027",
     publications: [
       {
+        title: "Mining Utility-Maximizing Prices for Mixed Bundles",
+        authors: "Ezekiel Ong Young and Hady W. Lauw",
+        venue:
+          "ACM Transactions on Management Information Systems (TMIS), to appear",
+        pdfUrl:
+          "https://www.dropbox.com/scl/fi/jamtlnj5sm09ualuz2zgd/tmis27.pdf?rlkey=q1dj936rxc7aeebysqcmpesd8&dl=0",
+      },
+      {
+        title:
+          "Enhancing Review-Augmented Contrastive Recommendation with LLM-based Generation",
+        authors: "Hoang Dong, Yuan Fang, and Hady W. Lauw",
+        venue:
+          "ACM Transactions on Intelligent Systems and Technology (TIST), to appear",
+        pdfUrl:
+          "https://www.dropbox.com/scl/fi/fs1f6k6m8mgavst4e0mbg/tist27b.pdf?rlkey=4owpqrjf59601dws1f6pphtua&dl=0",
+      },
+      {
+        title:
+          "VARIUM+: Semantic Expert-Structured Memory-Augmented Variational Autoencoder for Multi-Interest Recommendation",
+        authors: "Nhu-Thuat Tran and Hady W. Lauw",
+        venue:
+          "ACM Transactions on Intelligent Systems and Technology (TIST), to appear",
+        pdfUrl:
+          "https://www.dropbox.com/scl/fi/lfpfuh73j30riysovce3h/tist26.pdf?rlkey=pbknfccbu45vno7wnzrxxo12h&dl=0",
+      },
+      {
         title: "Personalized Evidence Extraction from Reviews",
         authors: "Hanh Tran, Trung-Hoang Le, Hady W. Lauw",
         venue:
@@ -36,16 +62,12 @@ export const PUBLICATIONS_DATA: YearSection[] = [
     year: "2026",
     publications: [
       {
-        title: "Mining Utility-Maximizing Prices for Mixed Bundles",
-        authors: "Ezekiel Ong Young and Hady W. Lauw",
-        venue:
-          "ACM Transactions on Management Information Systems (TMIS), to appear",
-      },
-      {
         title:
           "Per-Starting-Point Plausibility and Diversity Bounds for Score-Based Diffusion Models",
         authors: "Nguyen Minh Quang and Hady W. Lauw",
         venue: "Neural Information Processing Systems (NeurIPS'26), Dec 2026",
+        pdfUrl:
+          "https://www.dropbox.com/scl/fi/vdob6n7vk0xpypibr0bnm/neurips26.pdf?rlkey=tzb29plo8bh0psy34gumk6pz9&dl=0",
       },
       {
         title: "Learning Evidence Distributions for Recommendation Explanation",
@@ -53,6 +75,8 @@ export const PUBLICATIONS_DATA: YearSection[] = [
           "Hanh Tran, Uyen Nguyen, Ha-Minh-Hien Nguyen, Trung-Hoang Le, and Hady W. Lauw",
         venue:
           "International ACM SIGIR Conference on Information Retrieval in the Asia Pacific (SIGIR-AP'26), Dec 2026",
+        pdfUrl:
+          "https://www.dropbox.com/scl/fi/gnsheayt2ri7jzgnyyih4/sigirap26.pdf?rlkey=o0ntxfmgh639tszpyiybquu1f&dl=0",
       },
       {
         title:
@@ -60,6 +84,8 @@ export const PUBLICATIONS_DATA: YearSection[] = [
         authors: "Ezekiel Ong Young and Hady W. Lauw",
         venue:
           "ACM International Conference on AI in Finance (ICAIF'26), Nov 2026",
+        pdfUrl:
+          "https://www.dropbox.com/scl/fi/y1afpprigytbyo83fxy11/icaif26.pdf?rlkey=proynnq6toz65bvk9sg4v8vvw&dl=0",
       },
       {
         title:
@@ -69,27 +95,12 @@ export const PUBLICATIONS_DATA: YearSection[] = [
           "Conference on Empirical Methods in Natural Language Processing (EMNLP'26), Oct 2026",
       },
       {
-        title:
-          "Enhancing Review-Augmented Contrastive Recommendation with LLM-based Generation",
-        authors: "Hoang Dong, Yuan Fang, and Hady W. Lauw",
-        venue:
-          "ACM Transactions on Intelligent Systems and Technology (TIST), to appear",
-      },
-      {
         title: "Real-Time Gaining Subscribers by Messaging",
         authors: "Konstantinos Theocharidis and Hady W. Lauw",
-        venue: "IEEE Transactions on Computational Social Systems, to appear",
+        venue:
+          "IEEE Transactions on Computational Social Systems, Vol. 13, No. 5, Oct 2026",
         pdfUrl:
           "https://www.dropbox.com/scl/fi/msufxek5m1zl4afgp5qov/tcss26b.pdf?rlkey=1a6wk9ms924zwp5kzf85i407i&dl=0",
-      },
-      {
-        title:
-          "VARIUM+: Semantic Expert-Structured Memory-Augmented Variational Autoencoder for Multi-Interest Recommendation",
-        authors: "Nhu-Thuat Tran and Hady W. Lauw",
-        venue:
-          "ACM Transactions on Intelligent Systems and Technology (TIST), to appear",
-        pdfUrl:
-          "https://www.dropbox.com/scl/fi/lfpfuh73j30riysovce3h/tist26.pdf?rlkey=pbknfccbu45vno7wnzrxxo12h&dl=0",
       },
       {
         title:
@@ -114,7 +125,7 @@ export const PUBLICATIONS_DATA: YearSection[] = [
           "Consistent Attributions for Transformer-Based Reversible Comparison Classifiers",
         authors: "Thi-Phuong Le and Hady W. Lauw",
         venue:
-          "Data Mining and Knowledge Discovery (DAMI), ECML PKDD 2026 Journal Track",
+          "Data Mining and Knowledge Discovery (DAMI), Vol. 40, No. 39, ECML PKDD 2026 Journal Track",
         pdfUrl:
           "https://www.dropbox.com/scl/fi/t4l5y5knqqyqc4ony7xnw/ml26.pdf?rlkey=ntwqd9gm4p17ej71xur3q02dq&dl=0",
       },
