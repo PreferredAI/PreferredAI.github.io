@@ -339,7 +339,9 @@
 
 /* Typography inline code and code block styling */
 .prose
-:where(code):not(:where([class~="not-prose"], [class~="not-prose"] *))::before,
+  :where(code):not(
+    :where([class~="not-prose"], [class~="not-prose"] *)
+  )::before,
 .prose
   :where(code):not(
     :where([class~="not-prose"], [class~="not-prose"] *)
