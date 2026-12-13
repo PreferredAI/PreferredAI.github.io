@@ -23,8 +23,9 @@ minimumReleaseAgeExclude:
   - body-parser@2.4.0
   - undici@7.30.1
   - qs@6.16.1
-  - minimatch@11.0.1
+  - minimatch@11.0.1 || 11.0.8
   - glob@14.0.2
+  - terser@5.51.3
 
 overrides:
   '@keystatic/core>js-yaml': 4.3.2
