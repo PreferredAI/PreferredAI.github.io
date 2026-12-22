@@ -15,7 +15,7 @@ This July, I headed to Melbourne to attend the SIGIR 2026, which ran from 20 to 
 
 For years, recommender systems have been caught between two worlds: collaborative filtering (CF) models that excel at finding hidden behavioral patterns but they they mainly exploit structural user-item interaction graphs while overlooking semantic signals from text and categories. Moreover, CF embeddings are abstract representations, which hampers interpretability and opportunities for explainable personalization. On the other hand, and Large Language Models (LLMs) that excel at understanding meaning and explaining why you might like something but they predictions rely mainly on content signals from item descriptions or user history, limiting the ability to capture high-order collaborative patterns.
 
-![](/uploads/teaching-llms-to-speak-collaborative-filtering-introducing-verbalightgcn/img-7388.jpg)![](/uploads/teaching-llms-to-speak-collaborative-filtering-introducing-verbalightgcn/img-7388.heic)
+![](/uploads/teaching-llms-to-speak-collaborative-filtering-introducing-verbalightgcn/img-7388.jpg)
 
 *Professor Hady W. Lauw, my supervisor, and me at SIGIR 2026.*
 
