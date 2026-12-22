@@ -16,15 +16,15 @@
     "@keystatic/core": "^0.6.9",
     "@keystatic/next": "^5.0.5",
     "next": "16.4.6",
-    "react": "19.3.0",
+    "react": "19.3.1",
     "react-aria": "3.52.1",
-    "react-dom": "19.3.0",
+    "react-dom": "19.3.1",
     "react-stately": "3.50.0"
   },
   "devDependencies": {
     "@opennextjs/cloudflare": "^1.20.20",
     "@types/node": "^26.6.11",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "typescript": "^6.0.3",
     "wrangler": "^4.170.0"
