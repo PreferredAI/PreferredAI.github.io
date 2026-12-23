@@ -19,14 +19,6 @@ export const PUBLICATIONS_DATA: YearSection[] = [
     year: "2027",
     publications: [
       {
-        title: "Mining Utility-Maximizing Prices for Mixed Bundles",
-        authors: "Ezekiel Ong Young and Hady W. Lauw",
-        venue:
-          "ACM Transactions on Management Information Systems (TMIS), to appear",
-        pdfUrl:
-          "https://www.dropbox.com/scl/fi/jamtlnj5sm09ualuz2zgd/tmis27.pdf?rlkey=q1dj936rxc7aeebysqcmpesd8&dl=0",
-      },
-      {
         title:
           "Enhancing Review-Augmented Contrastive Recommendation with LLM-based Generation",
         authors: "Hoang Dong, Yuan Fang, and Hady W. Lauw",
@@ -45,6 +37,12 @@ export const PUBLICATIONS_DATA: YearSection[] = [
           "https://www.dropbox.com/scl/fi/lfpfuh73j30riysovce3h/tist26.pdf?rlkey=pbknfccbu45vno7wnzrxxo12h&dl=0",
       },
       {
+        title: "Revenue Cost of Access Commitment in Assignment Markets",
+        authors: "Ezekiel Ong Young and Hady Wl. Lauw",
+        venue:
+          "Findings of International Conference on Autonomous Agents and Multiagent Systems (Findings of AAMAS'27), May 2027",
+      },
+      {
         title: "Personalized Evidence Extraction from Reviews",
         authors: "Hanh Tran, Trung-Hoang Le, Hady W. Lauw",
         venue:
@@ -61,6 +59,14 @@ export const PUBLICATIONS_DATA: YearSection[] = [
   {
     year: "2026",
     publications: [
+      {
+        title: "Mining Utility-Maximizing Prices for Mixed Bundles",
+        authors: "Ezekiel Ong Young and Hady W. Lauw",
+        venue:
+          "ACM Transactions on Management Information Systems (TMIS), Vol. 17, No. 4, Dec 2026",
+        pdfUrl:
+          "https://www.dropbox.com/scl/fi/jamtlnj5sm09ualuz2zgd/tmis27.pdf?rlkey=q1dj936rxc7aeebysqcmpesd8&dl=0",
+      },
       {
         title:
           "Per-Starting-Point Plausibility and Diversity Bounds for Score-Based Diffusion Models",
